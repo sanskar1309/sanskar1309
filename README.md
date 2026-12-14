@@ -6,7 +6,7 @@ dashboards, incident reporting, onboarding portals that hold up across four loca
 **Vue 3 · Nuxt · Inertia** at work, on production SaaS and RegTech platforms.
 **React · Next.js App Router · TypeScript** across everything below.
 
-Nagpur, India · open to remote · [Portfolio](https://sanskarmaharwade.vercel.app/) · [LinkedIn](https://linkedin.com/in/sanskarmaharwade) · rmaharwade@gmail.com
+Nagpur, India · open to remote · [Portfolio](https://sanskarmaharwade.vercel.app/) · [LinkedIn](https://linkedin.com/in/sanskar-maharwade) · rmaharwade@gmail.com
 
 ---
 
